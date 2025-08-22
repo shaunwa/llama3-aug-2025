@@ -1,0 +1,98 @@
+Company Policy: Responsible Use of Generative AI
+
+Document Version: 1.0
+Effective Date: [Insert Date]
+Approved By: [Executive/Board]
+
+1. Purpose
+
+This policy establishes guidelines for the responsible and ethical use of Generative Artificial Intelligence (GenAI) technologies within [Company Name]. As AI systems are increasingly integrated into our operations, it is critical that employees understand how to use these tools effectively, securely, and in alignment with company values.
+
+The goal of this policy is to:
+
+Ensure consistent and compliant usage of GenAI across teams.
+
+Protect company data, intellectual property, and client information.
+
+Promote transparency, accuracy, and accountability in AI-assisted work.
+
+2. Scope
+
+This policy applies to all employees, contractors, and third-party partners of [Company Name] who use or interact with GenAI tools in the course of their work. It covers both internal and external use cases, including but not limited to:
+
+Drafting written communications.
+
+Generating code, designs, or creative content.
+
+Summarizing documents or recordings.
+
+Customer-facing interactions supported by AI.
+
+3. Acceptable Use
+
+Employees may use GenAI tools for tasks that enhance productivity, creativity, or efficiency, provided that:
+
+The output is reviewed and verified by a human before publication or delivery.
+
+Confidential or personally identifiable information (PII) is not entered into external AI systems without explicit approval.
+
+Generated content is not used to mislead stakeholders, fabricate data, or violate intellectual property rights.
+
+Examples of approved use cases:
+
+Drafting an initial version of marketing copy to be refined by a human editor.
+
+Generating test data for software QA environments.
+
+Creating summaries of meeting notes for internal distribution.
+
+4. Prohibited Use
+
+The following activities are strictly prohibited:
+
+Submitting client-sensitive information, trade secrets, or regulated data into GenAI systems.
+
+Using GenAI to impersonate individuals, fabricate endorsements, or misrepresent company positions.
+
+Relying solely on AI-generated outputs without human oversight in decision-making processes.
+
+Employing GenAI to produce discriminatory, offensive, or harmful content.
+
+5. Data Security and Compliance
+
+All employees must adhere to [Company Name]’s existing data privacy and cybersecurity policies when using GenAI. When using external platforms:
+
+Only company-approved GenAI tools should be used.
+
+Output that involves sensitive or strategic information must be stored securely on company systems.
+
+Any suspected data leakage or misuse of AI must be reported immediately to the Information Security team.
+
+6. Accountability and Oversight
+
+Each department manager is responsible for monitoring AI usage within their team.
+
+Employees are accountable for the accuracy and appropriateness of AI-assisted outputs.
+
+The Compliance Office will review and update this policy annually or as needed to reflect evolving technology and regulations.
+
+7. Training and Awareness
+
+All employees must complete annual training on responsible AI use, including:
+
+Best practices for prompt design and verification.
+
+Risks associated with biased or incorrect AI outputs.
+
+Guidelines for safeguarding proprietary and client information.
+
+8. Enforcement
+
+Violations of this policy may result in disciplinary action, up to and including termination of employment or contract, as well as potential legal consequences in cases of regulatory non-compliance.
+
+9. Policy Review
+
+This policy will be reviewed every 12 months by the AI Governance Committee to ensure it remains relevant, effective, and aligned with industry standards.
+
+Acknowledgement
+By using GenAI systems at [Company Name], employees acknowledge that they have read, understood, and agree to comply with this policy.
